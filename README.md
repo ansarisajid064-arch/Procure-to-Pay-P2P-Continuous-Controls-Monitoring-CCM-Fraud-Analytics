@@ -5,7 +5,7 @@ Automated **SQL + Python** audit tests that scan a procure-to-pay dataset for co
 **Business problem:** in procure-to-pay, money leaves the company on the strength of three documents (purchase order, goods receipt, invoice) and a handful of approvals. Manual sampling checks a few percent of transactions. This project tests **100%** of them, every run, and ranks vendors by risk so an auditor knows where to look first.
 
 ![Report summary](docs/summary.png)
-
+![Report summary](docs/summary1.png)
 ## What it found (sample dataset: 362 invoices, 350 POs, 60 vendors)
 
 | Test | Result |
